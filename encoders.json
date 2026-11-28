@@ -1,0 +1,33 @@
+{
+  "gender": [
+    "Female",
+    "Male",
+    "Other"
+  ],
+  "department": [
+    "Cardiology",
+    "Dermatology",
+    "General Medicine",
+    "Neurology",
+    "Oncology",
+    "Orthopedics",
+    "Pediatrics"
+  ],
+  "diagnosis": [
+    "Asthma",
+    "Cancer",
+    "Diabetes",
+    "Flu",
+    "Fracture",
+    "Healthy",
+    "Hypertension",
+    "Migraine"
+  ],
+  "treatment": [
+    "Medication",
+    "Observation",
+    "Surgery",
+    "Therapy",
+    "Vaccination"
+  ]
+}

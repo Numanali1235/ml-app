@@ -1,0 +1,93 @@
+{
+  "feature_names": [
+    "age",
+    "gender",
+    "department",
+    "diagnosis",
+    "treatment",
+    "length_of_stay",
+    "admission_month",
+    "bill_amount"
+  ],
+  "class_names": [
+    "Admitted",
+    "Discharged",
+    "Under Treatment"
+  ],
+  "accuracy": 0.3303,
+  "feature_ranges": {
+    "age": [
+      1.0,
+      90.0,
+      45.0
+    ],
+    "gender": [
+      0.0,
+      2.0,
+      1.0
+    ],
+    "department": [
+      0.0,
+      6.0,
+      3.0
+    ],
+    "diagnosis": [
+      0.0,
+      7.0,
+      4.0
+    ],
+    "treatment": [
+      0.0,
+      4.0,
+      2.0
+    ],
+    "length_of_stay": [
+      0.0,
+      728.0,
+      182.0
+    ],
+    "admission_month": [
+      1.0,
+      12.0,
+      6.0
+    ],
+    "bill_amount": [
+      2009.66,
+      199991.66,
+      100044.505
+    ]
+  },
+  "categorical": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "department": [
+      "Cardiology",
+      "Dermatology",
+      "General Medicine",
+      "Neurology",
+      "Oncology",
+      "Orthopedics",
+      "Pediatrics"
+    ],
+    "diagnosis": [
+      "Asthma",
+      "Cancer",
+      "Diabetes",
+      "Flu",
+      "Fracture",
+      "Healthy",
+      "Hypertension",
+      "Migraine"
+    ],
+    "treatment": [
+      "Medication",
+      "Observation",
+      "Surgery",
+      "Therapy",
+      "Vaccination"
+    ]
+  }
+}
